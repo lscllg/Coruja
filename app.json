@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Coruja",
+    "slug": "coruja",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#160D1C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Coruja",
+      "shortName": "Coruja",
+      "themeColor": "#160D1C",
+      "backgroundColor": "#160D1C",
+      "lang": "pt-BR",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#160D1C"
+        }
+      ],
+      "expo-router",
+      "expo-font",
+      "expo-status-bar"
+    ],
+    "scheme": "coruja",
+    "backgroundColor": "#160D1C",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
