@@ -1,6 +1,10 @@
 # Coruja — Plataforma Inteligente de Estudos
 
-App mobile (iOS e Android) feito com **Expo SDK 58 + React Native + Expo Router**, a partir do documento `app.md`.
+**App de estudos para engenharia com uma tutora de IA que não inventa fórmulas.**
+
+App mobile (iOS e Android) feito com **Expo SDK 58 + React Native + Expo Router + TypeScript**. Cada aula tem uma camada didática e outra técnica, exercícios com correção que mostra *onde* o raciocínio desviou, revisão espaçada dos erros e uma tutora (a coruja) que responde primeiro com o conteúdo validado e só usa IA quando conectada, sempre marcando o que foi gerado por IA.
+
+**Por que fiz:** no curso de Engenharia de Controle e Automação (IFSP Suzano) eu queria um material que explicasse o mesmo assunto de jeitos diferentes e que me mostrasse em que passo eu errei, não só se a resposta final estava certa.
 
 ## Como rodar
 
@@ -89,6 +93,10 @@ npm run deploy:web
 
 Na primeira vez, o comando pede login na Vercel pelo navegador e faz algumas perguntas sobre o projeto (aceite as sugestões). No iPhone, abra o link no Safari → Compartilhar → **Adicionar à Tela de Início**.
 
+## Tecnologias
+
+TypeScript · React Native · Expo (SDK 58) · Expo Router · AsyncStorage · Supabase Edge Functions · Vercel
+
 ## Comandos úteis
 
 ```bash
@@ -96,3 +104,8 @@ npx tsc --noEmit         # checagem de tipos
 npx expo-doctor          # diagnóstico de dependências
 npx expo start --clear   # limpa o cache se algo estranho acontecer
 ```
+
+
+## Autora
+
+**Luísa Callegari**, estudante de Engenharia de Controle e Automação no IFSP Suzano · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADsa-callegari)
